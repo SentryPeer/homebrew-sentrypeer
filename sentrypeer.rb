@@ -1,8 +1,8 @@
 class Sentrypeer < Formula
   desc "Honeypot for a distributed p2p list of bad actor IP addresses and phone numbers"
   homepage "https://sentrypeer.org"
-  url "https://github.com/SentryPeer/SentryPeer/releases/download/v4.0.5/sentrypeer-4.0.5.tar.gz"
-  sha256 "e7342207cf85c5ad5be7ed03b98efb28eb42849d74fa62f19690173ef301c2a3"
+  url "https://github.com/SentryPeer/SentryPeer/releases/download/v5.0.0/sentrypeer-5.0.0.tar.gz"
+  sha256 "56ebe3b6a33122b6d9a2b62f3efe9307e728d1d2582a212a7ed95b6a898b981e"
   license any_of: ["GPL-2.0-only", "GPL-3.0-only"]
 
   depends_on "autoconf" => :build
